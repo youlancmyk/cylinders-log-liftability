@@ -1,0 +1,8 @@
+# Lean build artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.c
+*.o
